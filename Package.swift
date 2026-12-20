@@ -45,7 +45,7 @@ let package = Package(
     ],
     dependencies: [
         // RevenueCat SDK
-        .package(url: "https://github.com/RevenueCat/purchases-ios.git", from: "5.90.0"),
+        .package(url: "https://github.com/RevenueCat/purchases-ios-spm.git", from: "5.90.0"),
     ],
     targets: [
         // The length of a plan, with no dependency, so the onboarding step can name it without
@@ -64,7 +64,7 @@ let package = Package(
             name: "Subscription",
             dependencies: [
                 "SubscriptionCore",
-                .product(name: "RevenueCat", package: "purchases-ios")
+                .product(name: "RevenueCat", package: "purchases-ios-spm")
             ],
             path: "Sources/Subscription"
         ),
@@ -85,8 +85,8 @@ let package = Package(
             dependencies: [
                 "Subscription",
                 "SubscriptionUI",
-                .product(name: "RevenueCat", package: "purchases-ios"),
-                .product(name: "RevenueCatUI", package: "purchases-ios")
+                .product(name: "RevenueCat", package: "purchases-ios-spm"),
+                .product(name: "RevenueCatUI", package: "purchases-ios-spm")
             ],
             path: "Sources/SubscriptionRevenueCatUI"
         ),
@@ -114,8 +114,8 @@ let package = Package(
             name: "SubscriptionRevenueCatUITests",
             dependencies: [
                 "SubscriptionRevenueCatUI",
-                .product(name: "RevenueCat", package: "purchases-ios"),
-                .product(name: "RevenueCatUI", package: "purchases-ios")
+                .product(name: "RevenueCat", package: "purchases-ios-spm"),
+                .product(name: "RevenueCatUI", package: "purchases-ios-spm")
             ],
             path: "Tests/SubscriptionRevenueCatUITests"
         )

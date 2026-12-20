@@ -294,7 +294,7 @@ cannot be tested on a simulator.
 
 - iOS 17.0+ / macOS 14.0+
 - Swift 6.0+
-- [RevenueCat SDK](https://github.com/RevenueCat/purchases-ios) 5.90.0+
+- [RevenueCat SDK](https://github.com/RevenueCat/purchases-ios-spm) 5.90.0+
 
 ## Installation
 

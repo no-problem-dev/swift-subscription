@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.11.0] - 2026-12-20
+
+### Changed
+- RevenueCat comes from `purchases-ios-spm` instead of `purchases-ios`. The appgrowstack SDK
+  (swift-app-sdk 0.26.0) depends on `purchases-ios-spm`, and SwiftPM refuses a graph where both
+  packages declare the `RevenueCat` target. An app that also names `purchases-ios` directly moves
+  to `purchases-ios-spm`; the products (`RevenueCat`, `RevenueCatUI`) keep their names.
+
 ## [3.10.1] - 2026-11-15
 
 ### Fixed
